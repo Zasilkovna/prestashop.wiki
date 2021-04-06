@@ -1,1 +1,2 @@
-Welcome to the prestashop 1.7 wiki!
+[Návod k modulu v češtině](Installation)
+
